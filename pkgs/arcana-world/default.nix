@@ -23,7 +23,7 @@
 let
   tui = buildGoModule rec {
     pname = "arcana-world";
-    version = "0.4.4";
+    version = "0.4.8";
 
     inherit (import ./sources.nix { inherit fetchFromGitHub; }) src;
 
